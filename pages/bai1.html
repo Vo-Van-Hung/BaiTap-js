@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài 1</title>
+</head>
+
+<body>
+    <div class="px-3">
+        <p class="py-4 text-xl">💰 Tính tiền lương nhân viên</p>
+        <div class="px-4 py-10 bg-white border-l-3 border-blue-400 rounded-md shadow-xl">
+            <p class="font-bold">💡 Đề bài: </p>
+            <p> Công thức: Lương = Lương 1 ngày * số ngày làm </p>
+            <p>Kiến thức áp dụng: </p>
+            <ul class="list-disc px-10 mt-10">
+                <li>Tìm tới thẻ và lấy giá trị</li>
+                <li>Tạo hàm cơ bản</li>
+                <li>Gắn sự kiện click cho button</li>
+                <li>Thay đổi nội dung cho thẻ</li>
+                <li>Xử lý load trang với button của form</li>
+            </ul>
+
+            <!-- input -->
+            <div class="grid grid-cols-3 gap-6 px-3 mt-5 pb-10">
+
+                <input id="luongMotNgay" class="grid-span-1 px-2 py-2 bg-gray-100 border-1 rounded-md shadow-lg"
+                    placeholder=" Nhập lương một ngày" type="number">
+
+                <input id="soNgayLam" class="px-2 py-2 bg-gray-100 border-1 rounded-md shadow-lg"
+                    placeholder=" Số ngày làm" type="number">
+
+                <button id="btn-calulation"
+                    class="col-span-3 w-50 bg-blue-500 text-white px-6 py-3 rounded-lg font-semibold hover:bg-blue-600 focus:outline-none focus:ring-4 focus:ring-blue-300 active:scale-95 active:bg-blue-700 transition-all duration-200">
+                    Tính
+                </button>
+
+                <p id="ketQua" class="col-span-3 px-2 py-2 bg-green-100 rounded-md shadow-lg">👉 </p>
+            </div>
+        </div>
+    </div>
+    <!-- MAIN JS -->
+    <script src="../assets/js/bai1.js"></script>
+</body>
+
+</html>

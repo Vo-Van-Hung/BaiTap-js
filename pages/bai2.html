@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài 2</title>
+</head>
+
+<body>
+    <div class="px-3">
+        <p class="py-4 text-xl">📚 Tính giá trị trung bình</p>
+        <div class="px-4 py-10 bg-white border-l-3 border-blue-400 rounded-md shadow-xl">
+            <p class="font-bold">💡 Gợi ý: </p>
+            <p>Kiến thức áp dụng: </p>
+            <ul class="list-disc px-10 mt-5">
+                <li>Tìm tới thẻ và lấy giá trị</li>
+                <li>Tạo hàm cơ bản</li>
+                <li>Gắn sự kiện click cho button</li>
+                <li>Thay đổi nội dung cho thẻ</li>
+                <li>Xử lý load trang với button của form</li>
+                <li>Xử lý ép kiểu dữ liệu</li>
+            </ul>
+
+            <!-- input -->
+            <div class="grid grid-cols-3 gap-6 px-3 mt-5 pb-10">
+
+                <input id="soThuNhat" class="grid-span-1 px-2 py-2 bg-gray-100 border-1 rounded-md shadow-lg"
+                    placeholder=" Nhập số thứ nhất" type="number">
+
+                <input id="soThuHai" class="px-2 py-2 bg-gray-100 border-1 rounded-md shadow-lg"
+                    placeholder=" Nhập số thứ hai" type="number">
+
+                <input id="soThuBa" class="px-2 py-2 bg-gray-100 border-1 rounded-md shadow-lg"
+                    placeholder=" Nhập số thứ ba" type="number">
+
+                <input id="soThuTu" class="px-2 py-2 bg-gray-100 border-1 rounded-md shadow-lg"
+                    placeholder=" Nhập số thứ tư" type="number">
+
+                <input id="soThuNam" class="px-2 py-2 bg-gray-100 border-1 rounded-md shadow-lg"
+                    placeholder=" Nhập số thứ năm" type="number">
+
+                <button id="btn-calulation"
+                    class="col-span-3 w-50 bg-blue-500 text-white px-6 py-3 rounded-lg font-semibold hover:bg-blue-600 focus:outline-none focus:ring-4 focus:ring-blue-300 active:scale-95 active:bg-blue-700 transition-all duration-200">
+                    Tính trung bình
+                </button>
+
+                <p id="ketQua" class="col-span-3 px-2 py-2 bg-green-100 rounded-md shadow-lg">👉 </p>
+            </div>
+        </div>
+    </div>
+    <!-- MAIN JS -->
+    <script src="../assets/js/bai2.js"></script>
+</body>
+
+</html>

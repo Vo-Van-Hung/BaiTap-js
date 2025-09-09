@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài 3</title>
+</head>
+
+<body>
+    <div class="px-3">
+        <p class="py-4 text-xl">💱 Quy đổi tiền</p>
+        <div class="px-4 py-10 bg-white border-l-3 border-blue-400 rounded-md shadow-xl">
+            <p class="font-bold">💡 Gợi ý: </p>
+            <p>Kiến thức áp dụng: </p>
+            <ul class="list-disc px-10 mt-5">
+                <li>Áp dụng các kiến thức như bài 1 và 2</li>
+                <li>Giá USD mặc định 1 USD = 23500</li>
+                <li>Có thể dùng thêm NumberFormat để số tiền hiển thị đẹp hơn: <a class="font-semibold text-blue-600" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/NumberFormat">NumberFormat</a>
+                    VD: new Intl.NumberFormat('vn-VN').format(23500); => 23,500 </li>
+            </ul>
+
+            <!-- input -->
+            <div class="grid grid-cols-3 gap-6 px-3 mt-5 pb-10">
+
+                <input id="soTienUSD" class="grid-span-1 px-2 py-2 bg-gray-100 border-1 rounded-md shadow-lg"
+                    placeholder=" Nhập số tiền USD" type="number">
+
+                <button id="btn-calulation"
+                    class="col-span-3 w-50 bg-blue-500 text-white px-6 py-3 rounded-lg font-semibold hover:bg-blue-600 focus:outline-none focus:ring-4 focus:ring-blue-300 active:scale-95 active:bg-blue-700 transition-all duration-200">
+                    Quy đổi tiền
+                </button>
+
+                <p id="ketQua" class="col-span-3 px-2 py-2 bg-green-100 rounded-md shadow-lg">👉 </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- MAIN JS -->
+    <script src="../assets/js/bai3.js"></script>
+</body>
+
+</html>
